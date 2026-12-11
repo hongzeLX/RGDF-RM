@@ -1,0 +1,54 @@
+{
+  "method": "RGDF-RM",
+  "source_archives": [
+    "Shotgun_FD_B1B2B3_FourModel_Ready_v1",
+    "ShotgunV9_CaseI_6GPU_4ModelFair_V1_4"
+  ],
+  "original_core_sources": {
+    "Shotgun_FD_B1B2B3_FourModel_Ready_v1/zo_core.py": {
+      "sha256": "8b67cb661f2aedc729ec8fd865544f6cd238b378229f9a39f406b7eed56c5f5b"
+    },
+    "paper_suite/models.py": {
+      "sha256": "927c5957d7abf1df57aa21ca3bbc2ada3ffc2e7bac625ce12bf0dd8330773df6"
+    },
+    "structured_suite/equations.py": {
+      "sha256": "21798a6168a5e62010234fd61e9e6b897d682c0d3783a7ea934f1ff9dbdb6a68"
+    },
+    "structured_suite/operators.py": {
+      "sha256": "81f4a26adafae98c85e3b999b343b3ff54ed53d9009cdc554b2bce76d03287c7"
+    },
+    "structured_suite/evaluation.py": {
+      "sha256": "e04b96ab262fd7796bfa210ca481ecdcae2eae1b87d19da48e31699bbd1360f6"
+    },
+    "structured_suite/train.py": {
+      "sha256": "75b7fb57400b6c84c17b207547d91d1e04568dd9e68a322fdc10bb5d68d1831b"
+    },
+    "v9/paper20_equation.py": {
+      "sha256": "c99b01d23b4121e65624da35eecf699c052ac3ad9990beb53c953dd80935d0d7"
+    },
+    "v9/train_final.py": {
+      "sha256": "e33ade000a9cf6cb17ffbbc45bf2b59826e02fec3d181db7f96804948026780d"
+    },
+    "v9/zo_core.py": {
+      "sha256": "8b67cb661f2aedc729ec8fd865544f6cd238b378229f9a39f406b7eed56c5f5b"
+    }
+  },
+  "caseI_parameter_shas": {
+    "20": {
+      "bank_sha256": "12f0b3b0d6d9ff87391f2845ec8f6ae0941a2c2f011f0907141c68c4bc95614a",
+      "w_sha256": "81c89af95074dcc82ab0f13ef37b304f48bff48dd501203969962eb4d42712bc",
+      "v_sha256": "104347eb64e9292ff670e50592c6dd360bd0d55a99197b596ee001aa619836c2"
+    },
+    "100": {
+      "bank_sha256": "8d683dff9dac33bd434c8f51f195936d50cf48d1650205a4961a60369f1f8f0f",
+      "w_sha256": "c63cb9c50a7599582d3e567a90b37fb9b089fb6c997826f75c35e3569caf41eb",
+      "v_sha256": "c12d41ffda11fc745c588cc1bbd04798e6f834f1c393139757150fe80a8cb7ac"
+    }
+  },
+  "caseI_model_sources": {
+    "20": "du-ouyang/ZO4PDE at commit 441558ddb9da82731a54fdd3572c0875d6e58f0d",
+    "100": "DeepOptimalControl/DeepPicardIteration at commit e8616c2f531c9f95299b246a13c1180b8f02822a"
+  },
+  "source_algorithm_note": "The underlying core.py is identical byte-for-byte in both user archives. B1-B3 structured PDE definitions and operator evaluation retain the archived calculations.",
+  "known_discrepancy": "B2 original control_indices tests direction only, whereas the manuscript describes joint direction/sign. Both metrics are distinguished in the new evaluator."
+}

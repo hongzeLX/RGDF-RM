@@ -1,0 +1,26 @@
+{
+  "B1": {
+    "exact_two_step_checkpoint_weight_parity": true,
+    "max_abs_parameter_difference": 0.0
+  },
+  "B2": {
+    "exact_two_step_checkpoint_weight_parity": true,
+    "max_abs_parameter_difference": 0.0
+  },
+  "B3": {
+    "exact_two_step_checkpoint_weight_parity": true,
+    "max_abs_parameter_difference": 0.0
+  },
+  "CaseI_20D_synthetic_two_feature": {
+    "exact_two_step_checkpoint_weight_parity": true,
+    "not_official_PDE_parameters": true,
+    "original_losses": [
+      0.050369951874017715,
+      0.043460115790367126
+    ],
+    "release_losses": [
+      0.050369951874017715,
+      0.043460115790367126
+    ]
+  }
+}

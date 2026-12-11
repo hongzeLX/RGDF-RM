@@ -1,0 +1,18 @@
+{
+  "CaseI-20D": {
+    "sha256": "12f0b3b0d6d9ff87391f2845ec8f6ae0941a2c2f011f0907141c68c4bc95614a",
+    "path": "data/banks/caseI_20d.npz"
+  },
+  "B1-B3-20D": {
+    "sha256": "a616d32df6a210a47de01381e9a2263d2b0e784e8fc6e66047ad40e849b02fca",
+    "path": "data/banks/B_d20_n4096_h256.npz"
+  },
+  "CaseI-100D": {
+    "sha256": "8d683dff9dac33bd434c8f51f195936d50cf48d1650205a4961a60369f1f8f0f",
+    "path": "data/banks/caseI_100d.npz"
+  },
+  "B1-B3-100D": {
+    "sha256": "ebd864cba6cefb485bad8043b387f0058ca1d7279051c795c6398a68cee23d95",
+    "path": "data/banks/B_d100_n4096_h256.npz"
+  }
+}
